@@ -2,14 +2,14 @@
 
 - [ ] 0.1.0
   - [ ] access control
-  - [ ] [NestedSets](#NestedSets) | [@nestedSets](https://github.com/ivansglazunov/metre/tree/nestedSets)
+  - [ ] nested sets [@nestedSets](https://github.com/ivansglazunov/metre/tree/nestedSets)
     - [ ] tests
     - [ ] multiposition
     - [ ] recursive
 - [ ] 0.0.1
   - [ ] pagination
   - [ ] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
-- [x] 0.0.0 | [@master](https://github.com/ivansglazunov/metre/tree/master)
+- [x] 0.0.0 [@master](https://github.com/ivansglazunov/metre/tree/master)
   - [x] normalize.css
   - [x] server view rendering
   - [x] collections simpl-schema
