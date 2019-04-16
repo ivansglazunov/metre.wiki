@@ -1,7 +1,5 @@
 # Roadmap
 
-- [ ] ?
-  - [ ] server data rendering
 - [ ] 0.1.0
   - [ ] access control
   - [ ] [NestedSets](#NestedSets) | [@nestedSets](https://github.com/ivansglazunov/metre/tree/nestedSets)
@@ -10,6 +8,7 @@
     - [ ] recursive
 - [ ] 0.0.1
   - [ ] pagination
+  - [x] server data rendering
 - [x] 0.0.0 | [@master](https://github.com/ivansglazunov/metre/tree/master)
   - [x] normalize.css
   - [x] server view rendering
