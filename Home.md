@@ -1,7 +1,5 @@
 # Roadmap
 
-## Master
-
 - [ ] ?
   - [ ] server data rendering
 - [ ] 0.1.0
