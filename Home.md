@@ -1,5 +1,8 @@
 # Roadmap
 
+- ?
+  - [ ] file upload, download
+  - [ ] streaming
 - [ ] 0.1.0
   - [ ] access control
   - [ ] nested sets [@nestedSets](https://github.com/ivansglazunov/metre/tree/nestedSets)
@@ -10,6 +13,7 @@
   - [ ] pagination
   - [ ] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
 - [x] 0.0.0 [@master](https://github.com/ivansglazunov/metre/tree/master)
+  - [x] client cursor and subscription hybrid
   - [x] normalize.css
   - [x] server view rendering
   - [x] collections simpl-schema
