@@ -8,7 +8,7 @@
     - [ ] recursive
 - [ ] 0.0.1
   - [ ] pagination
-  - [x] server data rendering
+  - [ ] server side data rendering [@master](https://github.com/ivansglazunov/metre/tree/ssdr)
 - [x] 0.0.0 | [@master](https://github.com/ivansglazunov/metre/tree/master)
   - [x] normalize.css
   - [x] server view rendering
