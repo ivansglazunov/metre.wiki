@@ -11,6 +11,7 @@
 - [ ] 0.0.1
   - [ ] pagination
 - [x] 0.0.0 | [@master](https://github.com/ivansglazunov/metre/tree/master)
+  - [x] normalize.css
   - [x] server view rendering
   - [x] collections simpl-schema
   - [x] collections ts interfaces
