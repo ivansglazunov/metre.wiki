@@ -10,7 +10,7 @@
     - [ ] multiposition
     - [ ] recursive
 - [ ] 0.0.1
-  - [ ] pagination
+  - [ ] pagination and react table integration
   - [ ] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
 - [x] 0.0.0 [@master](https://github.com/ivansglazunov/metre/tree/master)
   - [x] client cursor and subscription hybrid
