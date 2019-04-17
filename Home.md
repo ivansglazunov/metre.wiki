@@ -12,9 +12,9 @@
 - [ ] 0.0.1
   - [ ] pagination and react table integration
   - [ ] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
-- [x] 0.0.0 [@master](https://github.com/ivansglazunov/metre/tree/master)
+- [ ] 0.0.0 [@master](https://github.com/ivansglazunov/metre/tree/master)
   - [x] client cursor and subscription hybrid
-  - [x] normalize.css
+  - [ ] normalize.css
   - [x] server view rendering
   - [x] collections simpl-schema
   - [x] collections ts interfaces
