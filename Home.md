@@ -10,7 +10,7 @@
     - [ ] transactions
     - [ ] multipositions
     - [ ] recursive
-    - [ ] tree spaces balancing
+    - [ ] spaces balancing
 - [ ] 0.0.1
   - [ ] pagination and react table integration
   - [ ] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
