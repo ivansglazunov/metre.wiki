@@ -8,8 +8,9 @@
   - [ ] nested sets [@nestedSets](https://github.com/ivansglazunov/metre/tree/nestedSets)
     - [ ] tests
     - [ ] transactions
-    - [ ] multiposition
+    - [ ] multipositions
     - [ ] recursive
+    - [ ] tree spaces balancing
 - [ ] 0.0.1
   - [ ] pagination and react table integration
   - [ ] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
