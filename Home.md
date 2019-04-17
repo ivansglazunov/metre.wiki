@@ -7,6 +7,7 @@
   - [ ] access control
   - [ ] nested sets [@nestedSets](https://github.com/ivansglazunov/metre/tree/nestedSets)
     - [ ] tests
+    - [ ] transactions
     - [ ] multiposition
     - [ ] recursive
 - [ ] 0.0.1
