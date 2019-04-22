@@ -5,18 +5,18 @@
   - [ ] streaming
 - [ ] 0.1.0
   - [ ] access control
-  - [ ] nested sets [@nestedSets](https://github.com/ivansglazunov/metre/tree/nestedSets)
-    - [ ] tests
-    - [ ] transactions
-    - [ ] multipositions
+  - [x] nested sets [@nestedSets](https://github.com/ivansglazunov/metre/tree/nestedSets)
+    - [x] tests
+    - [x] transactions
+    - [x] multipositions
     - [ ] recursive
     - [ ] spaces balancing
 - [ ] 0.0.1
   - [ ] pagination and react table integration
-  - [ ] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
+  - [x] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
 - [ ] 0.0.0 [@master](https://github.com/ivansglazunov/metre/tree/master)
   - [x] client cursor and subscription hybrid
-  - [ ] normalize.css
+  - [x] normalize.css
   - [x] server view rendering
   - [x] collections simpl-schema
   - [x] collections ts interfaces
