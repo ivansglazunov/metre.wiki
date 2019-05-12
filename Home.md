@@ -3,7 +3,7 @@
 - ?
   - [ ] file upload, download
   - [ ] streaming
-  - [ ] builds
+  - [ ] auto travis-ci/gitlab-ci builds
     - [ ] linux-server
     - [ ] linux-app
     - [ ] mac-app
