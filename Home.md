@@ -12,11 +12,13 @@
     - [ ] recursive
     - [ ] spaces balancing
 - [ ] 0.0.1
-  - [x] pagination and react table integration
+  - [x] pagination
     - [x] pagination and filtering
     - [x] custom storages from props, states and url params
+  - [x] react-table
+  - [ ] nested sets react-table viewer
   - [x] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
-- [ ] 0.0.0 [@master](https://github.com/ivansglazunov/metre/tree/master)
+- [x] 0.0.0 [@master](https://github.com/ivansglazunov/metre/tree/master)
   - [x] client cursor and subscription hybrid
   - [x] normalize.css
   - [x] server view rendering
