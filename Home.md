@@ -28,7 +28,7 @@
   - [x] react-table
   - [ ] nested sets react-table viewer
   - [x] server side data rendering
-  - [ ] [heroku demo build](https://meteor-metre.herokuapp.com)
+  - [x] [heroku demo build](https://meteor-metre.herokuapp.com)
 - [x] 0.0.0
   - [x] client cursor and subscription hybrid
   - [x] normalize.css
