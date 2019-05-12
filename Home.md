@@ -3,6 +3,15 @@
 - ?
   - [ ] file upload, download
   - [ ] streaming
+  - [ ] builds
+    - [ ] linux-server
+    - [ ] linux-app
+    - [ ] mac-app
+    - [ ] win-app
+    - [ ] android-app
+    - [ ] ios-app
+    - [ ] chrome-app
+    - [ ] chrome-ext
 - [ ] 0.1.0
   - [ ] access control
   - [x] nested sets
