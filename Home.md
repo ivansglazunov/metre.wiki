@@ -29,6 +29,8 @@
   - [ ] nested sets react-table viewer
   - [x] server side data rendering
   - [x] [heroku demo build](https://meteor-metre.herokuapp.com)
+  - [ ] [coverage](https://github.com/serut/meteor-coverage)
+  - [ ] auto doc
 - [x] 0.0.0
   - [x] client cursor and subscription hybrid
   - [x] normalize.css
