@@ -12,15 +12,9 @@
     - [ ] recursive
     - [ ] spaces balancing
 - [ ] 0.0.1
-  - [ ] pagination and react table integration
-    - [x] pagination
-    - [ ] custom filtering by
-      - [ ] string
-      - [ ] number
-      - [ ] number range
-      - [ ] date
-      - [ ] date range
-      - [ ] and or
+  - [x] pagination and react table integration
+    - [x] pagination and filtering
+    - [x] custom storages from props, states and url params
   - [x] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
 - [ ] 0.0.0 [@master](https://github.com/ivansglazunov/metre/tree/master)
   - [x] client cursor and subscription hybrid
