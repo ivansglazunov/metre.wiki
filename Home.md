@@ -5,7 +5,7 @@
   - [ ] streaming
 - [ ] 0.1.0
   - [ ] access control
-  - [x] nested sets [@nestedSets](https://github.com/ivansglazunov/metre/tree/nestedSets)
+  - [x] nested sets
     - [x] tests
     - [x] transactions
     - [x] multipositions
@@ -15,10 +15,12 @@
   - [x] pagination
     - [x] pagination and filtering
     - [x] custom storages from props, states and url params
+    - [ ] columns, sorts, filters separated sortable lists
   - [x] react-table
   - [ ] nested sets react-table viewer
-  - [x] server side data rendering [@ssdr](https://github.com/ivansglazunov/metre/tree/ssdr)
-- [x] 0.0.0 [@master](https://github.com/ivansglazunov/metre/tree/master)
+  - [x] server side data rendering
+  - [ ] [heroku demo build](https://meteor-metre.herokuapp.com)
+- [x] 0.0.0
   - [x] client cursor and subscription hybrid
   - [x] normalize.css
   - [x] server view rendering
