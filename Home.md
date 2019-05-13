@@ -31,7 +31,7 @@
   - [x] [heroku demo build](https://meteor-metre.herokuapp.com)
   - [ ] [coverage](https://github.com/serut/meteor-coverage)
   - [ ] auto doc
-  - [ ] [travis-ci](https://travis-ci.org/ivansglazunov/metre)
+  - [x] [travis-ci](https://travis-ci.org/ivansglazunov/metre)
 - [x] 0.0.0
   - [x] client cursor and subscription hybrid
   - [x] normalize.css
