@@ -27,6 +27,7 @@
     - [ ] columns, sorts, filters separated sortable lists
   - [x] react-table
   - [ ] nested sets react-table viewer
+  - [ ] values as `{ _id values { type { _id name values [{ _id value }] } } }`
   - [x] server side data rendering
   - [x] [heroku demo build](https://meteor-metre.herokuapp.com)
   - [ ] [coverage](https://github.com/serut/meteor-coverage)
