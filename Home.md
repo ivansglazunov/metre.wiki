@@ -13,7 +13,7 @@
     - [ ] chrome-app
     - [ ] chrome-ext
 - [ ] 0.1.0
-  - [ ] access control
+  - [ ] access control [https://github.com/englue/meteor-publish-composite](https://github.com/englue/meteor-publish-composite)
   - [x] nested sets
     - [x] tests
     - [x] transactions
@@ -28,7 +28,7 @@
   - [x] react-table
   - [ ] nested sets react-table viewer
   - [ ] values as `{ _id values { type { _id name values [{ _id value }] } } }`
-  - [x] server side data rendering
+  - [x] server side data rendering (minimum guest data rendering, maximum current user data rendering)
   - [x] [heroku demo build](https://meteor-metre.herokuapp.com)
   - [ ] [coverage](https://github.com/serut/meteor-coverage)
   - [ ] auto doc
@@ -36,7 +36,7 @@
 - [x] 0.0.0
   - [x] client cursor and subscription hybrid
   - [x] normalize.css
-  - [x] server view rendering
+  - [x] server react view rendering (just react without meteor data ecosystem)
   - [x] collections simpl-schema
   - [x] collections ts interfaces
   - [x] react routes
