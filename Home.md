@@ -20,6 +20,7 @@
     - [x] multipositions
     - [ ] recursive
     - [ ] spaces balancing
+    - [ ] package
 - [ ] 0.0.1
   - [x] pagination
     - [x] pagination and filtering
