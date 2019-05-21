@@ -13,15 +13,21 @@
     - [ ] chrome-app
     - [ ] chrome-ext
 - [ ] 0.1.0
-  - [ ] access control [https://github.com/englue/meteor-publish-composite](https://github.com/englue/meteor-publish-composite)
+  - [ ] formula / num / string / range types
+  - [ ] meteor store component
+  - [ ] access control based on ns selects [https://github.com/englue/meteor-publish-composite](https://github.com/englue/meteor-publish-composite)
   - [x] nested sets
     - [x] tests
     - [x] transactions
     - [x] multipositions
     - [ ] recursive
     - [ ] spaces balancing
-    - [ ] package
+    - [ ] meteor package
+    - [ ] selects by tree ranges
 - [ ] 0.0.1
+  - [ ] versions - releases of system
+  - [ ] ga ym full support
+  - [ ] auth wia go gh ya fb vk ok oa pass
   - [x] pagination
     - [x] pagination and filtering
     - [x] custom storages from props, states and url params
