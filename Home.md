@@ -3,6 +3,7 @@
 - ?
   - [ ] file upload, download
   - [ ] streaming
+  - [ ] [cluster](https://github.com/meteorhacks/cluster)
   - [ ] auto travis-ci/gitlab-ci builds
     - [ ] linux-server
     - [ ] linux-app
