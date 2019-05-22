@@ -27,6 +27,7 @@
 - [ ] 0.0.1
   - [ ] versions - releases of system
   - [ ] ga ym full support
+  - [ ] pretend other user
   - [ ] auth wia go gh ya fb vk ok oa pass
   - [x] pagination
     - [x] pagination and filtering
