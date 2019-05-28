@@ -4,6 +4,7 @@
   - [ ] file upload, download
   - [ ] streaming
   - [ ] [cluster](https://github.com/meteorhacks/cluster)
+  - [ ] [optimization meteor reloads](https://medium.com/@lucashansen/faster-meteor-reloads-62cca5b56460)
   - [ ] auto travis-ci/gitlab-ci builds
     - [ ] linux-server
     - [ ] linux-app
