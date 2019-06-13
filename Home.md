@@ -40,10 +40,9 @@
     - [x] custom storages from props, states and url params
     - [ ] columns, sorts, filters separated sortable lists
   - [x] react-table
-  - [ ] nested sets react-table viewer
-  - [ ] values as `{ [type: string]: { _id values [{ _id value }] } } }`
+  - [x] nested sets react-table viewer
+  - [x] values as `{ [type: string]: { _id values [{ _id value }] } } }`
   - [x] server side data rendering (minimum guest data rendering, maximum current user data rendering)
-  - [x] [heroku demo build](https://meteor-metre.herokuapp.com)
   - [ ] [coverage](https://github.com/serut/meteor-coverage)
   - [ ] auto doc
   - [x] [travis-ci](https://travis-ci.org/ivansglazunov/metre)
