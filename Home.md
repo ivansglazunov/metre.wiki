@@ -1,6 +1,7 @@
 # Roadmap
 
 - ?
+  - [ ] passport.js auth, exploiting meteor users
   - [ ] blueprints for
     - [ ] tsx npm package
       - [ ] cra demo, building in ghp, auto bitsrc parse
@@ -45,6 +46,7 @@
   - [x] server side data rendering (minimum guest data rendering, maximum current user data rendering)
   - [ ] [coverage](https://github.com/serut/meteor-coverage)
   - [ ] auto doc
+  - [ ] heroku build
   - [x] [travis-ci](https://travis-ci.org/ivansglazunov/metre)
 - [x] 0.0.0
   - [x] client cursor and subscription hybrid
