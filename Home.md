@@ -1,7 +1,7 @@
 # Roadmap
 
 - ?
-  - [ ] passport.js auth, exploiting meteor users
+  - [ ] passport.js server/client auth, exploiting meteor users
   - [ ] blueprints for
     - [ ] tsx npm package
       - [ ] cra demo, building in ghp, auto bitsrc parse
