@@ -1,7 +1,6 @@
 # Roadmap
 
 - ?
-  - [ ] passport.js server/client auth, exploiting meteor users
   - [ ] blueprints for
     - [ ] tsx npm package
       - [ ] cra demo, building in ghp, auto bitsrc parse
@@ -32,6 +31,8 @@
     - [ ] meteor package
     - [ ] selects by tree ranges
 - [ ] 0.0.1
+  - [ ] bit support
+  - [x] passport.js server/client auth, exploiting meteor users
   - [ ] versions - releases of system
   - [ ] ga ym full support
   - [ ] pretend other user
